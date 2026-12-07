@@ -39,3 +39,6 @@ npm-debug.log*
 
 # local database backups
 /backups
+
+# local agent handoff note (never commit)
+HANDOFF.md
